@@ -25,7 +25,7 @@ ik had hier daarna nog een probleem mee omdat ik was vergeten om de storage te l
 
 
 
-# Bronnen
+# Bronnen:
 https://laravel.com/docs/10.x/filesystem
 https://laravel.com/docs/10.x/requests#storing-uploaded-files
 https://www.youtube.com/watch?v=986iFLWJ8o8
